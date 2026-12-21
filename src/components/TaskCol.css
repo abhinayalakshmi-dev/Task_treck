@@ -1,0 +1,8 @@
+.task_icon {
+  width: 30px;
+  margin-right: 5px;
+}
+.task_heading {
+  display: flex;
+  align-items: center;
+}
