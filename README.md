@@ -127,6 +127,7 @@ Through this project, I practiced:
 
 - GitHub: https://github.com/abhinayalakshmi-dev
 - LinkedIn: https://www.linkedin.com/in/abhinaya-lakshmi-7a2950325/
+- Vercel-deployment-live-link:https://tasktreck.vercel.app/
 
 ---
 
